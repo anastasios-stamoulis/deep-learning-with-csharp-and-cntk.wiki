@@ -1,4 +1,4 @@
-Here is a very simple way to install Python on Windows 10 in a local directory. 
+Here is a simple way to install Python on Windows 10 in a local directory. 
 
 No need to use any installers, or mess up with User or System variables (PATH, etc.). 
 
