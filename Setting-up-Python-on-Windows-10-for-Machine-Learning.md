@@ -43,7 +43,7 @@ import site
 ```
 Now we have a very bare-bones ("embedded") Python installation! 
 
-**Step 5**: Download `get-pip.py` (see also https://pip.pypa.io/en/stable/installing/)
+**Step 5**: download `get-pip.py` (see also https://pip.pypa.io/en/stable/installing/)
 ```
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 ```
@@ -53,7 +53,7 @@ This is how it will look like:
 [[https://github.com/anastasios-stamoulis/deep-learning-with-csharp-and-cntk/blob/master/Python/step_b.png]]
 
 
-**Step 6**: Install pip
+**Step 6**: install pip
 ```
 .\python get-pip.py
 ```
@@ -63,8 +63,17 @@ This is how it will look like:
 cd Scripts
 .\pip install cntk-gpu keras tensorflow-gpu tqdm pillow matplotlib pyqt5 pyside2 opencv-python pythonnet
 ```
-Finally, we get: 
+
+Here's the corresponding screenshot:
 
 [[https://github.com/anastasios-stamoulis/deep-learning-with-csharp-and-cntk/blob/master/Python/step_c.png]]
+
+**Step 7**: configure matplotlib to use the `Qt5Agg` backend. This is done by editing the file 
+`C:\local_tools\Python3.6.6\lib\site-packages\matplotlib\mpl-data\matplotlibrc`. Just open the file, and make the
+following edit: 
+```
+#backend      : TkAgg
+backend      : Qt5Agg
+```
 
 
