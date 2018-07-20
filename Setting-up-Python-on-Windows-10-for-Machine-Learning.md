@@ -29,7 +29,7 @@ This is how it will look like:
 
 **Step 4**: edit the file `python36_.pth`. So, type
 ```
-notepad python36_.pth
+notepad python36._pth
 ```
 and uncomment the last line `import site`. Then, save the file, and close notepad. 
 
